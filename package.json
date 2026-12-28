@@ -21,7 +21,7 @@
     },
     "dependencies": {
         "@t3-oss/env-core": "^0.13.0",
-        "cron": "^4.3.0",
+        "cron": "^5.0.0",
         "zod": "^4.0.0"
     },
     "devDependencies": {
